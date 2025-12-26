@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="SmartImportWizard">
+		<item key="SmartImportRootWizardPage.STORE_HIDE_ALREADY_OPEN" value="false"/>
+		<item key="SmartImportRootWizardPage.STORE_CLOSE_IMPORTED" value="false"/>
+		<item key="SmartImportRootWizardPage.STORE_NESTED_PROJECTS" value="true"/>
+		<item key="SmartImportRootWizardPage.STORE_CONFIGURE_NATURES" value="true"/>
+		<list key="org.eclipse.ui.internal.wizards.datatransfer.SmartImportRootWizardPage.knownSources">
+			<item value="C:\Users\nikol\Desktop\UML\εργαστηριο\11- Command, Observer, Monitor Object\PLH302.LAB.COM_OBS_DPs"/>
+			<item value="C:\Users\nikol\Desktop\UML\εργαστηριο\10 - prototype &amp; Builder design\PLH302.LAB.PROT.BUILDER.DPs.FULL"/>
+			<item value="C:\Users\nikol\Desktop\UML\εργαστηριο\09 - observe and model view controller design\PLH302.LAB.MVC.DPs"/>
+			<item value="C:\Users\nikol\Desktop\UML\εργαστηριο\08 - data access objects &amp; abstract\PLH302.LAB.AF-DAO.DPs.full"/>
+			<item value="C:\Users\nikol\Desktop\UML\εργαστηριο\08 - data access objects &amp; abstract\PLH302_LAB.DAO-AF_SKELETON"/>
+			<item value="C:\Users\nikol\Desktop\UML\εργαστηριο\07 - strategy &amp; CoR\PLH302.LAB.STRG.CoR.DPs.Full"/>
+			<item value="C:\Users\nikol\Desktop\UML\εργαστηριο\07 - strategy &amp; CoR\bankSkeleton"/>
+			<item value="C:\Users\nikol\Desktop\UML\εργαστηριο\06 - singleton &amp; factory\PLH302.LAB.F-S.DPs"/>
+			<item value="C:\Users\nikol\Desktop\UML\εργαστηριο\06 - singleton &amp; factory\lab\lab"/>
+			<item value="C:\Users\nikol\Desktop\UML\εργαστηριο\05 - bridge, adapter\PLH.302.LAB.B-A.DPs\PLH302.LAB.B-A.DPs"/>
+			<item value="C:\Users\nikol\Desktop\UML\εργαστηριο\05 - bridge, adapter\DrawingTool"/>
+			<item value="C:\Users\nikol\Desktop\UML\2023030024_2023030067_PROJECT2\BankOfTUC"/>
+		</list>
+		<section name="SmartImportWizard.dialogBounds">
+			<item key="DIALOG_X_ORIGIN" value="-169"/>
+			<item key="DIALOG_Y_ORIGIN" value="105"/>
+			<item key="DIALOG_WIDTH" value="943"/>
+			<item key="DIALOG_HEIGHT" value="626"/>
+			<item key="DIALOG_FONT_NAME" value="1|Segoe UI|9.0|0|WINDOWS|1|-15|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI"/>
+		</section>
+	</section>
+</section>

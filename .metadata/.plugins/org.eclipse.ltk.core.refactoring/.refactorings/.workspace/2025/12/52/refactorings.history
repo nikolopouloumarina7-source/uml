@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;PLH302.LAB.COM_OBS_DPs&apos;" deleteContents="false" description="Delete resource &apos;PLH302.LAB.COM_OBS_DPs&apos;" element1="/PLH302.LAB.COM_OBS_DPs" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1766413110597"/>
+</session>
